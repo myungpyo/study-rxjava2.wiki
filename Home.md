@@ -1,5 +1,5 @@
 Studying RxJava2
-([English](https://github.com/myungpyo/study-rxjava2/wiki/En:Home))
+([English](https://github.com/myungpyo/study-rxjava2/wiki/Home-(en)))
 
 
 - [Intro](https://github.com/myungpyo/study-rxjava2/wiki/Intro-(ko))
