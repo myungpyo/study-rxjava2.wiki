@@ -1,4 +1,4 @@
-This is home for studying Rxjava2.
+Studying Rxjava2.
 
 - [Intro](https://github.com/myungpyo/study-rxjava2/wiki/Intro-(en))
 - [Anatomy](https://github.com/myungpyo/study-rxjava2/wiki/Anatomy-(en))
